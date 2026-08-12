@@ -1,0 +1,16 @@
+FROM node:18-alpine
+
+WORKDIR /workspace
+
+COPY web/package.json web/package-lock.json* ./
+RUN npm install
+
+COPY web/ .
+
+# Build Vite application production static assets
+RUN npm run build
+
+EXPOSE 5173
+
+# Run Vite preview to serve the build assets on port 5173
+CMD ["npx", "vite", "preview", "--host", "0.0.0.0", "--port", "5173"]

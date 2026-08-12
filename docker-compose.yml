@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - sqlite_data:/workspace/db
+      - upload_data:/workspace/files
+    environment:
+      # Optional: set custom sqlite database URL inside workspace db directory
+      - DATABASE_URL=sqlite:///./db/finance.db
+    restart: always
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: always
+
+volumes:
+  sqlite_data:
+  upload_data:

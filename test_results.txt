@@ -1,0 +1,23 @@
+test_current_state_agent_fallback (test_agents.TestAgents.test_current_state_agent_fallback) ... ok
+test_forward_flags_agent_risk_warnings (test_agents.TestAgents.test_forward_flags_agent_risk_warnings) ... ok
+test_gap_detection_agent_detects_gaps (test_agents.TestAgents.test_gap_detection_agent_detects_gaps) ... ok
+test_api_documents_list (test_api.TestAPI.test_api_documents_list) ... ok
+test_api_health (test_api.TestAPI.test_api_health) ... ok
+test_auth_config_returns_google_enabled (test_api.TestAPI.test_auth_config_returns_google_enabled) ... ok
+test_chat_endpoint_no_document (test_api.TestAPI.test_chat_endpoint_no_document) ... ok
+test_email_login_invalid_credentials (test_api.TestAPI.test_email_login_invalid_credentials) ... ok
+test_email_login_success (test_api.TestAPI.test_email_login_success) ... ok
+test_email_registration_duplicate (test_api.TestAPI.test_email_registration_duplicate) ... ok
+test_email_registration_success (test_api.TestAPI.test_email_registration_success) ... ok
+test_email_registration_weak_password (test_api.TestAPI.test_email_registration_weak_password) ... ok
+test_forgot_password_simulated (test_api.TestAPI.test_forgot_password_simulated) ... ok
+test_csv_parser_valid (test_parsers.TestParsers.test_csv_parser_valid) ... ok
+test_image_parser_valid (test_parsers.TestParsers.test_image_parser_valid) ... ok
+test_validation_empty_or_random (test_validation.TestDocumentValidation.test_validation_empty_or_random) ... ok
+test_validation_financial_document (test_validation.TestDocumentValidation.test_validation_financial_document) ... ok
+test_validation_non_financial_resume (test_validation.TestDocumentValidation.test_validation_non_financial_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 13.335s
+
+OK

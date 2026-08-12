@@ -1,0 +1,9 @@
+﻿src/components/Button.tsx(2,25): error TS2792: Cannot find module 'lucide-react'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/pages/ReportPage.tsx(2,33): error TS2792: Cannot find module 'react-router-dom'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/pages/ReportPage.tsx(5,41): error TS2792: Cannot find module 'framer-motion'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/pages/ReportPage.tsx(30,8): error TS2792: Cannot find module 'lucide-react'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/pages/ReportPage.tsx(42,8): error TS2792: Cannot find module 'recharts'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/pages/ReportPage.tsx(300,37): error TS2550: Property 'values' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+src/services/api.ts(1,19): error TS2792: Cannot find module 'axios'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+src/services/api.ts(5,22): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', or 'nodenext'.
+src/services/api.ts(5,34): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
